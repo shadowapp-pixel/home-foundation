@@ -5,7 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 
-const DONATE_URL = "https://www.zeffy.com/YOUR-DONATE-LINK-HERE"; // �� swap this when ready
+const DONATE_URL = "https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-21359"; // �� swap this when ready
 
 const links = [
   { href: "/", label: "Home" },
