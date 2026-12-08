@@ -70,14 +70,25 @@ export default function Navbar() {
             </a>
           </div>
 
-          {/* Mobile menu button */}
-          <button
-            className="md:hidden p-2 text-[#1D3557]"
-            onClick={() => setOpen(!open)}
-            aria-label="Toggle menu"
+        {/* Mobile actions: Donate always visible + menu toggle */}
+        <div className="flex items-center gap-2 md:hidden">
+          <a
+            href={DONATE_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="px-4 py-2 bg-[#C8A96B] text-[#1D3557] text-sm font-semibold rounded-full hover:bg-[#DCC9A3] transition-colors"
           >
-            {open ? <X size={24} /> : <Menu size={24} />}
-          </button>
+            Donate
+          </a>
+            {/* Mobile menu button */}
+            <button
+              className="md:hidden p-2 text-[#1D3557]"
+              onClick={() => setOpen(!open)}
+              aria-label="Toggle menu"
+            >
+              {open ? <X size={24} /> : <Menu size={24} />}
+            </button>
+        </div>
         </div>
       </div>
 
