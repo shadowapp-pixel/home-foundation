@@ -1,4 +1,4 @@
-import { ShieldCheck, Building2, Home, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 const GIVE_URL =
   "https://www.zeffy.com/en-US/donation-form/friendraising-holiday-party";
@@ -14,24 +14,6 @@ export const metadata = {
     type: "website",
   },
 };
-
-const pillars = [
-  {
-    icon: ShieldCheck,
-    title: "Preserve affordability",
-    desc: "We protect the affordable apartments Maryland already has, so neighbors aren’t priced out of their communities.",
-  },
-  {
-    icon: Building2,
-    title: "Develop with partners",
-    desc: "We team up with mission-aligned developers, community organizations and public agencies to add new affordable homes.",
-  },
-  {
-    icon: Home,
-    title: "Acquire and rehabilitate",
-    desc: "We turn substandard or at-risk apartments into safe, quality homes that stay affordable.",
-  },
-];
 
 export default function ThankYouPage() {
   return (
@@ -81,7 +63,7 @@ export default function ThankYouPage() {
       {/* About */}
       <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="max-w-4xl mx-auto mb-8 text-center">
+          <div className="max-w-4xl mx-auto text-center">
             <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
               About Monarch Housing Partners
             </p>
@@ -100,28 +82,6 @@ export default function ThankYouPage() {
               moderate-income individuals and families have a stable place to
               call home.
             </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {pillars.map(({ icon: Icon, title, desc }) => (
-              <div
-                key={title}
-                className="card-hover bg-white border border-[#EAE6DD] rounded-2xl p-6 text-center"
-              >
-                <Icon
-                  className="w-9 h-9 text-[#1D3557] mb-3 mx-auto"
-                  strokeWidth={1.6}
-                  aria-hidden="true"
-                />
-                <h3
-                  className="text-xl text-[#1D3557] mb-2"
-                  style={{ fontFamily: "var(--font-playfair)" }}
-                >
-                  {title}
-                </h3>
-                <p className="text-[#2F2F2F]/80 leading-relaxed">{desc}</p>
-              </div>
-            ))}
           </div>
         </div>
       </section>
@@ -149,19 +109,6 @@ export default function ThankYouPage() {
               you raised over $3,950, blowing past it by more than 30 percent.
               This number includes Giving Tuesday donations as well as the
               Friendraising donations.
-            </p>
-            <p>
-              People ask me why we chose the name Monarch Housing Partners. The
-              meaning is deeper than just my alma mater being ODU Monarchs. A
-              monarch butterfly doesn’t begin with wings. It grows in stages,
-              and each stage needs a safe place to happen. Without that place,
-              the transformation never comes. I believe people are the same. A
-              stable, affordable home is where families steady themselves,
-              where children grow, and where parents build toward what’s next.
-              That is what MonarchHP exists to provide: the foundation and the
-              room for people to grow into who they’re meant to be. Your
-              generosity helps us lay that foundation. It moves us closer to
-              ensuring Maryland stays affordable for all.
             </p>
             <p>
               For an organization in its very first year, raising over $3,950
