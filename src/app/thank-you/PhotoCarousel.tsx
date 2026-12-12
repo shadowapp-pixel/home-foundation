@@ -1,0 +1,110 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import Image from "next/image";
+import { Camera, ChevronLeft, ChevronRight } from "lucide-react";
+
+// To add photos: put the files in /public/thank-you/ and list them here, e.g.
+// { src: "/thank-you/party-1.jpg", alt: "Guests at the holiday party" },
+// While this list is empty, numbered placeholders are shown instead.
+const PHOTOS: { src: string; alt: string }[] = [];
+
+const PLACEHOLDER_COUNT = 5;
+
+export default function PhotoCarousel() {
+  const trackRef = useRef<HTMLDivElement>(null);
+  const [active, setActive] = useState(0);
+  const count = PHOTOS.length || PLACEHOLDER_COUNT;
+
+  useEffect(() => {
+    const track = trackRef.current;
+    if (!track) return;
+    const onScroll = () => {
+      const slide = track.firstElementChild as HTMLElement | null;
+      if (!slide) return;
+      const step = slide.offsetWidth + 16;
+      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      setActive(atEnd ? count - 1 : Math.min(count - 1, Math.round(track.scrollLeft / step)));
+    };
+    track.addEventListener("scroll", onScroll, { passive: true });
+    return () => track.removeEventListener("scroll", onScroll);
+  }, [count]);
+
+  const goTo = (i: number) => {
+    const track = trackRef.current;
+    if (!track) return;
+    const target = Math.max(0, Math.min(count - 1, i));
+    const slide = track.children[target] as HTMLElement | undefined;
+    if (slide) track.scrollTo({ left: slide.offsetLeft - track.offsetLeft, behavior: "smooth" });
+  };
+
+  return (
+    <div className="relative">
+      <div
+        ref={trackRef}
+        className="flex gap-4 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-2 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        aria-label="Photos from the party"
+      >
+        {Array.from({ length: count }).map((_, i) => {
+          const photo = PHOTOS[i];
+          return (
+            <div
+              key={i}
+              className="relative snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden border border-[#EAE6DD]"
+            >
+              {photo ? (
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 85vw"
+                  className="object-cover"
+                />
+              ) : (
+                <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#EAE6DD] to-[#DCC9A3]/60 text-[#1D3557]/60">
+                  <Camera className="w-9 h-9" strokeWidth={1.5} aria-hidden="true" />
+                  <span className="text-sm font-medium">Photo {i + 1}</span>
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+
+      <div className="mt-5 flex items-center justify-center gap-4">
+        <button
+          type="button"
+          onClick={() => goTo(active - 1)}
+          disabled={active === 0}
+          aria-label="Previous photo"
+          className="w-11 h-11 rounded-full border border-[#1D3557]/20 text-[#1D3557] flex items-center justify-center hover:bg-[#1D3557] hover:text-white transition-colors disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-[#1D3557]"
+        >
+          <ChevronLeft className="w-5 h-5" aria-hidden="true" />
+        </button>
+        <div className="flex gap-2">
+          {Array.from({ length: count }).map((_, i) => (
+            <button
+              key={i}
+              type="button"
+              onClick={() => goTo(i)}
+              aria-label={`Go to photo ${i + 1}`}
+              aria-current={i === active}
+              className={`h-2 rounded-full transition-all ${
+                i === active ? "w-6 bg-[#C8A96B]" : "w-2 bg-[#1D3557]/20"
+              }`}
+            />
+          ))}
+        </div>
+        <button
+          type="button"
+          onClick={() => goTo(active + 1)}
+          disabled={active === count - 1}
+          aria-label="Next photo"
+          className="w-11 h-11 rounded-full border border-[#1D3557]/20 text-[#1D3557] flex items-center justify-center hover:bg-[#1D3557] hover:text-white transition-colors disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-[#1D3557]"
+        >
+          <ChevronRight className="w-5 h-5" aria-hidden="true" />
+        </button>
+      </div>
+    </div>
+  );
+}
