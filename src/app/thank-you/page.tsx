@@ -37,7 +37,7 @@ export default function ThankYouPage() {
   return (
     <>
       {/* Hero */}
-      <section className="pt-36 pb-20 bg-[#1D3557] relative overflow-hidden">
+      <section className="pt-28 pb-12 bg-[#1D3557] relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-10"
           style={{
@@ -46,11 +46,11 @@ export default function ThankYouPage() {
           }}
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6 lg:px-8 text-center flex flex-col items-center">
-          <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
+          <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
             Bernard’s Friendraising Holiday Party
           </p>
           <h1
-            className="text-5xl lg:text-7xl text-white leading-tight mb-6"
+            className="text-5xl lg:text-7xl text-white leading-tight mb-4"
             style={{ fontFamily: "var(--font-playfair)" }}
           >
             Thank you, friends.
@@ -61,7 +61,7 @@ export default function ThankYouPage() {
             Maryland.
           </p>
 
-          <div className="mt-10 px-10 sm:px-14 py-8 border border-[#C8A96B]/70 rounded-2xl flex flex-col items-center gap-2 bg-white/5">
+          <div className="mt-6 px-10 sm:px-14 py-6 border border-[#C8A96B]/70 rounded-2xl flex flex-col items-center gap-2 bg-white/5">
             <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase">
               Together we raised over
             </p>
@@ -79,19 +79,19 @@ export default function ThankYouPage() {
       </section>
 
       {/* About */}
-      <section className="py-24 bg-[#FAFAF7]">
+      <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="max-w-3xl mb-14">
+          <div className="max-w-4xl mb-8">
             <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
               About Monarch Housing Partners
             </p>
             <h2
-              className="text-4xl lg:text-5xl text-[#1D3557] leading-tight mb-6"
+              className="text-4xl lg:text-5xl text-[#1D3557] leading-tight mb-3"
               style={{ fontFamily: "var(--font-playfair)" }}
             >
               Safe, quality homes people can afford
             </h2>
-            <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-8" />
+            <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-5" />
             <p className="text-[#2F2F2F]/80 text-lg leading-relaxed">
               Monarch Housing Partners is a 501(c)(3) nonprofit based in Prince
               George’s County with a mission to make housing affordable all
@@ -106,15 +106,15 @@ export default function ThankYouPage() {
             {pillars.map(({ icon: Icon, title, desc }) => (
               <div
                 key={title}
-                className="card-hover bg-white border border-[#EAE6DD] rounded-2xl p-8"
+                className="card-hover bg-white border border-[#EAE6DD] rounded-2xl p-6"
               >
                 <Icon
-                  className="w-9 h-9 text-[#1D3557] mb-5"
+                  className="w-9 h-9 text-[#1D3557] mb-3"
                   strokeWidth={1.6}
                   aria-hidden="true"
                 />
                 <h3
-                  className="text-xl text-[#1D3557] mb-3"
+                  className="text-xl text-[#1D3557] mb-2"
                   style={{ fontFamily: "var(--font-playfair)" }}
                 >
                   {title}
@@ -127,14 +127,14 @@ export default function ThankYouPage() {
       </section>
 
       {/* Letter */}
-      <section className="py-24 bg-white border-y border-[#EAE6DD]">
+      <section className="py-12 bg-white border-y border-[#EAE6DD]">
         <div className="max-w-5xl mx-auto px-6 lg:px-8">
           <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
             Letter from the Executive Director
           </p>
-          <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-10" />
+          <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-6" />
 
-          <div className="space-y-5 text-[#2F2F2F]/85 text-lg lg:text-xl leading-relaxed">
+          <div className="space-y-4 text-[#2F2F2F]/85 text-lg lg:text-xl leading-relaxed">
             <p>Hi friends,</p>
             <p>
               I have to be honest with you: I’m still in awe. While planning my
@@ -177,7 +177,7 @@ export default function ThankYouPage() {
             <p>With heartfelt gratitude,</p>
           </div>
 
-          <div className="mt-8">
+          <div className="mt-6">
             <p
               className="text-3xl text-[#1D3557]"
               style={{ fontFamily: "var(--font-playfair)" }}
@@ -193,15 +193,15 @@ export default function ThankYouPage() {
       </section>
 
       {/* Give */}
-      <section className="py-24 bg-[#FAFAF7]">
+      <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center flex flex-col items-center">
           <h2
-            className="text-4xl lg:text-5xl text-[#1D3557] leading-tight mb-6"
+            className="text-4xl lg:text-5xl text-[#1D3557] leading-tight mb-4"
             style={{ fontFamily: "var(--font-playfair)" }}
           >
             There’s still time to give
           </h2>
-          <p className="text-[#2F2F2F]/80 text-lg leading-relaxed mb-10">
+          <p className="text-[#2F2F2F]/80 text-lg leading-relaxed mb-6">
             If you haven’t had the chance to give yet, there’s still time. Every
             gift made before December 31 helps us finish our first year strong,
             and all donations to Monarch Housing Partners are{" "}
@@ -217,7 +217,7 @@ export default function ThankYouPage() {
             Give now
             <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </a>
-          <p className="text-[#2F2F2F]/60 text-sm mt-10">
+          <p className="text-[#2F2F2F]/60 text-sm mt-6">
             Monarch Housing Partners Inc · A 501(c)(3) Nonprofit Organization ·
             EIN 42-4119681
           </p>
