@@ -1,4 +1,5 @@
 import { ArrowRight } from "lucide-react";
+import PhotoCarousel from "./PhotoCarousel";
 
 const GIVE_URL =
   "https://www.zeffy.com/en-US/donation-form/friendraising-holiday-party";
@@ -139,8 +140,26 @@ export default function ThankYouPage() {
         </div>
       </section>
 
-      {/* Give */}
+      {/* Photos */}
       <section className="py-12 bg-[#FAFAF7]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+          <div className="text-center mb-8">
+            <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
+              Friendraising Holiday Party
+            </p>
+            <h2
+              className="text-4xl lg:text-5xl text-[#1D3557] leading-tight"
+              style={{ fontFamily: "var(--font-playfair)" }}
+            >
+              Moments from the evening
+            </h2>
+          </div>
+          <PhotoCarousel />
+        </div>
+      </section>
+
+      {/* Give */}
+      <section className="py-12 bg-white border-t border-[#EAE6DD]">
         <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center flex flex-col items-center">
           <h2
             className="text-4xl lg:text-5xl text-[#1D3557] leading-tight mb-4"
