@@ -217,10 +217,6 @@ export default function ThankYouPage() {
             Give now
             <ArrowRight className="w-4 h-4" aria-hidden="true" />
           </a>
-          <p className="text-[#2F2F2F]/60 text-sm mt-6">
-            Monarch Housing Partners Inc · A 501(c)(3) Nonprofit Organization ·
-            EIN 42-4119681
-          </p>
         </div>
       </section>
     </>
