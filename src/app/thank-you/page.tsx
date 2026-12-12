@@ -81,7 +81,7 @@ export default function ThankYouPage() {
       {/* About */}
       <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="max-w-4xl mb-8">
+          <div className="max-w-4xl mx-auto mb-8 text-center">
             <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
               About Monarch Housing Partners
             </p>
@@ -91,7 +91,7 @@ export default function ThankYouPage() {
             >
               Safe, quality homes people can afford
             </h2>
-            <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-5" />
+            <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-5 mx-auto" />
             <p className="text-[#2F2F2F]/80 text-lg leading-relaxed">
               Monarch Housing Partners is a 501(c)(3) nonprofit based in Prince
               George’s County with a mission to make housing affordable all
@@ -106,10 +106,10 @@ export default function ThankYouPage() {
             {pillars.map(({ icon: Icon, title, desc }) => (
               <div
                 key={title}
-                className="card-hover bg-white border border-[#EAE6DD] rounded-2xl p-6"
+                className="card-hover bg-white border border-[#EAE6DD] rounded-2xl p-6 text-center"
               >
                 <Icon
-                  className="w-9 h-9 text-[#1D3557] mb-3"
+                  className="w-9 h-9 text-[#1D3557] mb-3 mx-auto"
                   strokeWidth={1.6}
                   aria-hidden="true"
                 />
