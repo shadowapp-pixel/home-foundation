@@ -66,8 +66,8 @@ export default function ThankYouPage() {
               Together we raised over
             </p>
             <p
-              className="text-white text-7xl lg:text-8xl leading-none"
-              style={{ fontFamily: "var(--font-playfair)" }}
+              className="text-white text-7xl lg:text-8xl font-bold leading-none tracking-tight tabular-nums"
+              style={{ fontFamily: "var(--font-inter)" }}
             >
               $3,950
             </p>
@@ -128,7 +128,7 @@ export default function ThankYouPage() {
 
       {/* Letter */}
       <section className="py-24 bg-white border-y border-[#EAE6DD]">
-        <div className="max-w-3xl mx-auto px-6 lg:px-8">
+        <div className="max-w-5xl mx-auto px-6 lg:px-8">
           <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
             Letter from the Executive Director
           </p>
