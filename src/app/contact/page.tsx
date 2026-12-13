@@ -11,7 +11,7 @@ export default function ContactPage() {
   return (
     <>
       {/* Header */}
-      <section className="pt-36 pb-20 bg-[#1D3557] relative overflow-hidden">
+      <section className="pt-28 pb-12 bg-[#1D3557] relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-10"
           style={{
@@ -36,9 +36,9 @@ export default function ContactPage() {
       </section>
 
       {/* Contact Content */}
-      <section className="py-24 bg-[#FAFAF7]">
+      <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* Info */}
             <div>
               <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
@@ -52,7 +52,7 @@ export default function ContactPage() {
               </h2>
               <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-8" />
 
-              <div className="space-y-6 mb-10">
+              <div className="space-y-6 mb-6">
                 <div className="flex items-start gap-4">
                   <div className="w-11 h-11 rounded-2xl bg-[#1D3557]/5 flex items-center justify-center flex-shrink-0">
                     <Mail size={18} className="text-[#C8A96B]" />
