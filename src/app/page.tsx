@@ -17,7 +17,7 @@ export default function HomePage() {
           className="absolute bottom-0 left-0 right-0 h-20 bg-[#FAFAF7]"
           style={{ clipPath: "polygon(0 100%, 100% 0, 100% 100%)" }}
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-32 pb-24">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 pt-28 pb-20">
           <div className="max-w-3xl">
 
             <h1
@@ -35,9 +35,9 @@ export default function HomePage() {
       </section>
 
       {/* Mission Highlight */}
-      <section className="py-24 bg-[#FAFAF7]">
+      <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
               <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
                 Our Mission
@@ -92,9 +92,9 @@ export default function HomePage() {
       </section>
 
       {/* Programs Overview */}
-      <section className="py-24 bg-[rgba(220,201,163,0.12)] border-y border-[#EAE6DD]">
+      <section className="py-12 bg-[rgba(220,201,163,0.12)] border-y border-[#EAE6DD]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-16">
+          <div className="text-center mb-8">
             <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
               What We Do
             </p>
@@ -148,7 +148,7 @@ export default function HomePage() {
             ))}
           </div>
 
-          <div className="text-center mt-12">
+          <div className="text-center mt-6">
             <Link
               href="/programs"
               className="inline-flex items-center gap-2 px-8 py-4 bg-[#1D3557] text-white rounded-full hover:bg-[#C8A96B] hover:text-[#1D3557] font-semibold transition-all duration-300 group"
@@ -161,7 +161,7 @@ export default function HomePage() {
       </section>
 
       {/* CTA */}
-      <section className="py-24 bg-[#1D3557] relative overflow-hidden">
+      <section className="py-12 bg-[#1D3557] relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-10"
           style={{
@@ -178,7 +178,7 @@ export default function HomePage() {
             Join Us in Creating
             <em className="block text-[#C8A96B] not-italic">Lasting Change</em>
           </h2>
-          <p className="text-white/70 text-lg mb-10 leading-relaxed">
+          <p className="text-white/70 text-lg mb-6 leading-relaxed">
             Whether you are a resident seeking housing support, a partner organization, or someone who believes in our mission — we would love to hear from you.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
