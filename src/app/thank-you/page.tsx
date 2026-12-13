@@ -8,12 +8,24 @@ const GIVE_URL =
 export const metadata = {
   title: "Thank You | Monarch Housing Partners",
   description:
-    "Thank you to everyone who came to Bernard's Friendraising Holiday Party. Together we raised over $4,200 for affordable housing in Maryland.",
+    "Thank you to everyone who came to our annual holiday party. Together we raised over $4,200 for affordable housing in Maryland.",
   openGraph: {
     title: "Thank you, friends. | Monarch Housing Partners",
     description:
-      "Together we raised over $4,200 for Monarch Housing Partners at Bernard's Friendraising Holiday Party.",
+      "Together we raised over $4,200 for Monarch Housing Partners at our annual holiday party.",
     type: "website",
+    images: [
+      {
+        url: "https://monarchhp.org/thank-you/share.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Guests in holiday sweaters smiling by the Christmas tree",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["https://monarchhp.org/thank-you/share.jpg"],
   },
 };
 
@@ -31,7 +43,7 @@ export default function ThankYouPage() {
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6 lg:px-8 text-center flex flex-col items-center">
           <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
-            Bernard’s Friendraising Holiday Party
+            The Annual Holiday Party
           </p>
           <h1
             className="text-5xl lg:text-7xl text-white leading-tight mb-4"
@@ -111,8 +123,8 @@ export default function ThankYouPage() {
               was so much more. You showed up, you listened, you asked
               questions, and you gave. Our goal for the evening was originally
               $2,000, but I quickly learned that goal didn’t align with the
-              support system I had. So we raised the goal to $3,000 and all of
-              you raised over $4,200, blowing past it by more than 30 percent.
+              support system I had. So we raised the goal to $3,500 and all of
+              you raised over $4,200, blowing past it by 20 percent.
               This number includes Giving Tuesday donations as well as the
               Friendraising donations.
             </p>
@@ -139,7 +151,7 @@ export default function ThankYouPage() {
             </p>
             <p className="text-[#2F2F2F]/70 mt-1">
               Executive Director and Board President, Monarch Housing Partners,
-              Inc
+              Inc.
             </p>
           </div>
         </div>
@@ -150,7 +162,7 @@ export default function ThankYouPage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-8">
             <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
-              Friendraising Holiday Party
+              The Annual Holiday Party
             </p>
             <h2
               className="text-4xl lg:text-5xl text-[#1D3557] leading-tight"
