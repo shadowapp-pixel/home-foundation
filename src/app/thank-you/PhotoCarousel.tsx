@@ -4,10 +4,17 @@ import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Camera, ChevronLeft, ChevronRight } from "lucide-react";
 
-// To add photos: put the files in /public/thank-you/ and list them here, e.g.
-// { src: "/thank-you/party-1.jpg", alt: "Guests at the holiday party" },
-// While this list is empty, numbered placeholders are shown instead.
-const PHOTOS: { src: string; alt: string }[] = [];
+// To add photos: put the files in /public/thank-you/ and list them here.
+// If this list is empty, numbered placeholders are shown instead.
+const PHOTOS: { src: string; alt: string }[] = [
+  { src: "/thank-you/party-1.jpg", alt: "Five guests in holiday sweaters smiling by the Christmas tree" },
+  { src: "/thank-you/party-2.jpg", alt: "A guest laughing beside the decorated Christmas tree" },
+  { src: "/thank-you/party-3.jpg", alt: "Four friends posing together at the party" },
+  { src: "/thank-you/party-4.jpg", alt: "Guests dancing and chatting in the gallery space" },
+  { src: "/thank-you/party-5.jpg", alt: "A Monarch Housing Partners sticker held up at the party" },
+  { src: "/thank-you/party-6.jpg", alt: "The DJ smiling behind the turntables" },
+  { src: "/thank-you/party-7.jpg", alt: "Three guests in holiday sweaters smiling together" },
+];
 
 const PLACEHOLDER_COUNT = 5;
 
@@ -50,15 +57,15 @@ export default function PhotoCarousel() {
           return (
             <div
               key={i}
-              className="relative snap-start shrink-0 w-[85%] sm:w-[48%] lg:w-[32%] aspect-[4/3] rounded-2xl overflow-hidden border border-[#EAE6DD]"
+              className="relative snap-start shrink-0 w-[75%] sm:w-[40%] lg:w-[24%] aspect-[3/4] rounded-2xl overflow-hidden border border-[#EAE6DD]"
             >
               {photo ? (
                 <Image
                   src={photo.src}
                   alt={photo.alt}
                   fill
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 85vw"
-                  className="object-cover"
+                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 40vw, 75vw"
+                  className="object-cover object-[center_35%]"
                 />
               ) : (
                 <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#EAE6DD] to-[#DCC9A3]/60 text-[#1D3557]/60">
