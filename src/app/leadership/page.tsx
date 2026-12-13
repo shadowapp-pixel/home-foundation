@@ -46,7 +46,7 @@ export default function LeadershipPage() {
   return (
     <>
       {/* Header */}
-      <section className="pt-36 pb-20 bg-[#1D3557] relative overflow-hidden">
+      <section className="pt-28 pb-12 bg-[#1D3557] relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-10"
           style={{
@@ -71,13 +71,13 @@ export default function LeadershipPage() {
       </section>
 
       {/* Executive Director */}
-      <section className="py-24 bg-[#FAFAF7]">
+      <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="max-w-5xl mx-auto">
             <div className="bg-white rounded-3xl border border-[#EAE6DD] shadow-sm overflow-hidden">
               <div className="grid grid-cols-1 lg:grid-cols-5">
                 {/* Portrait */}
-                <div className="lg:col-span-2 bg-gradient-to-br from-[#EAE6DD] to-[#DCC9A3] flex items-center justify-center p-12 min-h-[320px]">
+                <div className="lg:col-span-2 bg-gradient-to-br from-[#EAE6DD] to-[#DCC9A3] flex items-center justify-center p-8 min-h-[240px]">
                   <div className="text-center">
                     <div className="w-44 h-44 rounded-full overflow-hidden mx-auto mb-4 shadow-xl relative border-4 border-white/40">
                       <Image
@@ -92,7 +92,7 @@ export default function LeadershipPage() {
                 </div>
 
                 {/* Content */}
-                <div className="lg:col-span-3 p-10 lg:p-14">
+                <div className="lg:col-span-3 p-10 lg:p-8">
                   <div className="mb-6">
                     <h2
                       className="text-3xl text-[#1D3557] mb-1"
@@ -134,9 +134,9 @@ export default function LeadershipPage() {
       </section>
 
       {/* Board of Directors */}
-      <section className="py-24 bg-white border-t border-[#EAE6DD]">
+      <section className="py-12 bg-white border-t border-[#EAE6DD]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="text-center mb-14">
+          <div className="text-center mb-8">
             <h2
               className="text-4xl lg:text-5xl text-[#1D3557] mb-4"
               style={{ fontFamily: "var(--font-playfair)" }}
@@ -203,7 +203,7 @@ export default function LeadershipPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-[rgba(220,201,163,0.12)] border-t border-[#EAE6DD]">
+      <section className="py-10 bg-[rgba(220,201,163,0.12)] border-t border-[#EAE6DD]">
         <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
           <h2
             className="text-3xl text-[#1D3557] mb-4"
