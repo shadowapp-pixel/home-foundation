@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import PhotoCarousel from "./PhotoCarousel";
 
@@ -78,10 +79,14 @@ export default function ThankYouPage() {
             <p className="text-[#2F2F2F]/80 text-lg leading-relaxed">
               Monarch Housing Partners is a 501(c)(3) nonprofit based in Prince
               George’s County with a mission to make housing affordable all
-              across Maryland. We do this by acquiring, rehabilitating,
-              developing and preserving affordable housing so that low- and
-              moderate-income individuals and families have a stable place to
-              call home.
+              across Maryland. To learn how we do this, visit our{" "}
+              <Link
+                href="/about"
+                className="font-semibold text-[#1D3557] underline underline-offset-4 hover:text-[#C8A96B]"
+              >
+                About page
+              </Link>
+              .
             </p>
           </div>
         </div>
