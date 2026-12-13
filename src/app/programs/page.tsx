@@ -58,7 +58,7 @@ export default function ProgramsPage() {
   return (
     <>
       {/* Header */}
-      <section className="pt-36 pb-20 bg-[#1D3557] relative overflow-hidden">
+      <section className="pt-28 pb-12 bg-[#1D3557] relative overflow-hidden">
         <div
           className="absolute inset-0 opacity-10"
           style={{
@@ -83,7 +83,7 @@ export default function ProgramsPage() {
       </section>
 
       {/* Programs Grid */}
-      <section className="py-24 bg-[#FAFAF7]">
+      <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {programs.map((program, i) => (
@@ -132,9 +132,9 @@ export default function ProgramsPage() {
       </section>
 
       {/* Approach section */}
-      <section className="py-24 bg-white border-y border-[#EAE6DD]">
+      <section className="py-12 bg-white border-y border-[#EAE6DD]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             <div>
               <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
                 Our Approach
@@ -186,7 +186,7 @@ export default function ProgramsPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-[rgba(220,201,163,0.12)]">
+      <section className="py-10 bg-[rgba(220,201,163,0.12)]">
         <div className="max-w-3xl mx-auto px-6 lg:px-8 text-center">
           <h2
             className="text-3xl lg:text-4xl text-[#1D3557] mb-4"
