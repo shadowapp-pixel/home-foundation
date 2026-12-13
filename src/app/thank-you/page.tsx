@@ -8,11 +8,11 @@ const GIVE_URL =
 export const metadata = {
   title: "Thank You | Monarch Housing Partners",
   description:
-    "Thank you to everyone who came to our annual holiday party. Together we raised over $4,200 for affordable housing in Maryland.",
+    "Thank you to everyone who came to Bernard's Friendraising Holiday Party. Together we raised over $4,200 for affordable housing in Maryland.",
   openGraph: {
     title: "Thank you, friends. | Monarch Housing Partners",
     description:
-      "Together we raised over $4,200 for Monarch Housing Partners at our annual holiday party.",
+      "Together we raised over $4,200 for Monarch Housing Partners at Bernard's Friendraising Holiday Party.",
     type: "website",
     images: [
       {
@@ -43,7 +43,7 @@ export default function ThankYouPage() {
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6 lg:px-8 text-center flex flex-col items-center">
           <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
-            The Annual Holiday Party
+            Bernard’s Friendraising Holiday Party
           </p>
           <h1
             className="text-5xl lg:text-7xl text-white leading-tight mb-4"
@@ -115,7 +115,7 @@ export default function ThankYouPage() {
           <div className="space-y-4 text-[#2F2F2F]/85 text-lg lg:text-xl leading-relaxed">
             <p>Hi friends,</p>
             <p>
-              I have to be honest with you: I’m still in awe. While planning my
+              I have to be honest with you: I’m still in awe. While planning the
               annual holiday party this year, I thought it would be a great
               opportunity to do a small launch party and fundraiser for
               MonarchHP. I hoped a few friends would come, hear about what we’re
@@ -162,7 +162,7 @@ export default function ThankYouPage() {
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-8">
             <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
-              The Annual Holiday Party
+              Friendraising Holiday Party
             </p>
             <h2
               className="text-4xl lg:text-5xl text-[#1D3557] leading-tight"
