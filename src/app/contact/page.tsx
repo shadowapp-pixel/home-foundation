@@ -19,17 +19,17 @@ export default function ContactPage() {
               "radial-gradient(circle at 80% 60%, #C8A96B 0%, transparent 50%)",
           }}
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center">
           <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
             Get In Touch
           </p>
           <h1
-            className="text-5xl lg:text-6xl text-white leading-tight max-w-xl mb-6"
+            className="text-5xl lg:text-6xl text-white leading-tight max-w-xl mx-auto mb-6"
             style={{ fontFamily: "var(--font-playfair)" }}
           >
             We&apos;d Love to Hear From You
           </h1>
-          <p className="text-white/70 text-lg max-w-lg leading-relaxed">
+          <p className="text-white/70 text-lg max-w-lg mx-auto leading-relaxed">
             Whether you are a resident seeking housing support, a partner organization, or an individual who believes in our mission — reach out today.
           </p>
         </div>
