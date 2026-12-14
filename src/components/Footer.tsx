@@ -62,7 +62,7 @@ export default function Footer() {
 
         <div className="mt-6 pt-4 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/40">
           <span>© {new Date().getFullYear()} Monarch Housing Partners. All rights reserved.</span>
-          <span className="text-[#C8A96B]/60">Monarch Housing Partners is a registered nonprofit corporation in the State of Maryland and a tax-exempt 501(c)(3) organization. Donations are tax-deductible to the extent allowed by law. EIN: 42-4119681</span>
+          <span className="text-[#C8A96B]/60">Monarch Housing Partners is a registered nonprofit corporation in the State of Maryland and a tax-exempt 501(c)(3) organization. Donations are tax-deductible to the extent allowed by law. EIN: 42-4119681 · 1207 Abel Ave, Capitol Heights, MD 20743</span>
         </div>
       </div>
     </footer>
