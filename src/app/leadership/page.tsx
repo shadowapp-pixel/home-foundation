@@ -54,17 +54,17 @@ export default function LeadershipPage() {
               "radial-gradient(circle at 60% 40%, #C8A96B 0%, transparent 50%)",
           }}
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center">
           <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
             Leadership &amp; Governance
           </p>
           <h1
-            className="text-5xl lg:text-6xl text-white leading-tight max-w-2xl mb-6"
+            className="text-5xl lg:text-6xl text-white leading-tight max-w-2xl mx-auto mb-6"
             style={{ fontFamily: "var(--font-playfair)" }}
           >
             Meet Our Leadership
           </h1>
-          <p className="text-white/70 text-lg max-w-xl leading-relaxed">
+          <p className="text-white/70 text-lg max-w-xl mx-auto leading-relaxed">
             Monarch Housing Partners is guided by compassionate leaders dedicated to creating stability, opportunity, and lasting impact within the communities we serve.
           </p>
         </div>
