@@ -19,12 +19,12 @@ export default function AboutPage() {
               "radial-gradient(circle at 80% 30%, #C8A96B 0%, transparent 50%)",
           }}
         />
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center">
           <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
             Who We Are
           </p>
           <h1
-            className="text-5xl lg:text-6xl text-white leading-tight max-w-2xl"
+            className="text-5xl lg:text-6xl text-white leading-tight max-w-2xl mx-auto"
             style={{ fontFamily: "var(--font-playfair)" }}
           >
             About Monarch Housing Partners
