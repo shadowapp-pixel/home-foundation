@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Heart, CheckCircle2 } from "lucide-react";
+import { trackLeadFormConversion } from "@/lib/gtag";
 
 const inputClass =
   "w-full px-4 py-3 rounded-xl border border-[#EAE6DD] bg-[#FAFAF7] text-[#2F2F2F] text-sm focus:outline-none focus:border-[#C8A96B] focus:ring-2 focus:ring-[#C8A96B]/20 transition-all";
@@ -48,6 +49,7 @@ export default function ContactForm() {
       });
       const result = await res.json();
       if (result.success) {
+        trackLeadFormConversion();
         setStatus("success");
         form.reset();
       } else {
