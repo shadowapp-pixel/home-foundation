@@ -170,6 +170,9 @@ export default function ThankYouPage() {
             >
               Moments from the evening
             </h2>
+            <p className="text-[#2F2F2F]/60 text-sm mt-2">
+              (more pictures to be shared later)
+            </p>
           </div>
           <PhotoCarousel />
         </div>
