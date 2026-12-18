@@ -25,24 +25,44 @@ const PHOTOS: { src: string; alt: string }[] = [
 ];
 
 const PLACEHOLDER_COUNT = 5;
+const GAP = 16;
 
 export default function PhotoCarousel() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
+  const [atStart, setAtStart] = useState(true);
+  const [atEnd, setAtEnd] = useState(false);
+  const [centered, setCentered] = useState<number[]>([]);
   const count = PHOTOS.length || PLACEHOLDER_COUNT;
 
   useEffect(() => {
     const track = trackRef.current;
     if (!track) return;
-    const onScroll = () => {
-      const slide = track.firstElementChild as HTMLElement | null;
-      if (!slide) return;
-      const step = slide.offsetWidth + 16;
-      const atEnd = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
-      setActive(atEnd ? count - 1 : Math.min(count - 1, Math.round(track.scrollLeft / step)));
+    const update = () => {
+      const slides = Array.from(track.children) as HTMLElement[];
+      if (!slides.length) return;
+      const step = slides[0].offsetWidth + GAP;
+      const left = track.scrollLeft;
+      const width = track.clientWidth;
+      const end = left + width >= track.scrollWidth - 4;
+      setAtStart(left <= 4);
+      setAtEnd(end);
+      setActive(end ? count - 1 : Math.min(count - 1, Math.round(left / step)));
+      // Photos whose center sits in the middle half of the view are shown uncropped.
+      const mid: number[] = [];
+      slides.forEach((s, i) => {
+        const center = s.offsetLeft - track.offsetLeft + s.offsetWidth / 2 - left;
+        if (center > width * 0.25 && center < width * 0.75) mid.push(i);
+      });
+      setCentered(mid);
     };
-    track.addEventListener("scroll", onScroll, { passive: true });
-    return () => track.removeEventListener("scroll", onScroll);
+    update();
+    track.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      track.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
   }, [count]);
 
   const goTo = (i: number) => {
@@ -50,7 +70,19 @@ export default function PhotoCarousel() {
     if (!track) return;
     const target = Math.max(0, Math.min(count - 1, i));
     const slide = track.children[target] as HTMLElement | undefined;
-    if (slide) track.scrollTo({ left: slide.offsetLeft - track.offsetLeft, behavior: "smooth" });
+    if (!slide) return;
+    const max = track.scrollWidth - track.clientWidth;
+    track.scrollTo({ left: Math.min(max, slide.offsetLeft - track.offsetLeft), behavior: "smooth" });
+  };
+
+  // Arrows move one photo from wherever the carousel is now, so they also work at the end.
+  const move = (dir: 1 | -1) => {
+    const track = trackRef.current;
+    const slide = track?.firstElementChild as HTMLElement | null;
+    if (!track || !slide) return;
+    const step = slide.offsetWidth + GAP;
+    const current = Math.round(track.scrollLeft / step);
+    track.scrollTo({ left: Math.max(0, (current + dir) * step), behavior: "smooth" });
   };
 
   return (
@@ -62,19 +94,30 @@ export default function PhotoCarousel() {
       >
         {Array.from({ length: count }).map((_, i) => {
           const photo = PHOTOS[i];
+          const full = centered.includes(i);
           return (
             <div
               key={i}
-              className="relative snap-start shrink-0 w-[75%] sm:w-[40%] lg:w-[24%] aspect-[3/4] rounded-2xl overflow-hidden border border-[#EAE6DD]"
+              className="relative snap-start shrink-0 w-[75%] sm:w-[40%] lg:w-[24%] aspect-[3/4] rounded-2xl overflow-hidden border border-[#EAE6DD] bg-[#1D3557]"
             >
               {photo ? (
-                <Image
-                  src={photo.src}
-                  alt={photo.alt}
-                  fill
-                  sizes="(min-width: 1024px) 25vw, (min-width: 640px) 40vw, 75vw"
-                  className="object-cover object-[center_35%]"
-                />
+                <>
+                  <Image
+                    src={photo.src}
+                    alt=""
+                    aria-hidden="true"
+                    fill
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 40vw, 75vw"
+                    className={"object-cover scale-110 blur-xl transition-opacity duration-300 " + (full ? "opacity-60" : "opacity-0")}
+                  />
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    sizes="(min-width: 1024px) 25vw, (min-width: 640px) 40vw, 75vw"
+                    className={full ? "object-contain" : "object-cover object-[center_35%]"}
+                  />
+                </>
               ) : (
                 <div className="absolute inset-0 flex flex-col items-center justify-center gap-2 bg-gradient-to-br from-[#EAE6DD] to-[#DCC9A3]/60 text-[#1D3557]/60">
                   <Camera className="w-9 h-9" strokeWidth={1.5} aria-hidden="true" />
@@ -89,8 +132,8 @@ export default function PhotoCarousel() {
       <div className="mt-5 flex items-center justify-center gap-4">
         <button
           type="button"
-          onClick={() => goTo(active - 1)}
-          disabled={active === 0}
+          onClick={() => move(-1)}
+          disabled={atStart}
           aria-label="Previous photo"
           className="w-11 h-11 rounded-full border border-[#1D3557]/20 text-[#1D3557] flex items-center justify-center hover:bg-[#1D3557] hover:text-white transition-colors disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-[#1D3557]"
         >
@@ -102,18 +145,16 @@ export default function PhotoCarousel() {
               key={i}
               type="button"
               onClick={() => goTo(i)}
-              aria-label={`Go to photo ${i + 1}`}
+              aria-label={"Go to photo " + (i + 1)}
               aria-current={i === active}
-              className={`h-2 rounded-full transition-all ${
-                i === active ? "w-6 bg-[#C8A96B]" : "w-2 bg-[#1D3557]/20"
-              }`}
+              className={"h-2 rounded-full transition-all " + (i === active ? "w-6 bg-[#C8A96B]" : "w-2 bg-[#1D3557]/20")}
             />
           ))}
         </div>
         <button
           type="button"
-          onClick={() => goTo(active + 1)}
-          disabled={active === count - 1}
+          onClick={() => move(1)}
+          disabled={atEnd}
           aria-label="Next photo"
           className="w-11 h-11 rounded-full border border-[#1D3557]/20 text-[#1D3557] flex items-center justify-center hover:bg-[#1D3557] hover:text-white transition-colors disabled:opacity-30 disabled:hover:bg-transparent disabled:hover:text-[#1D3557]"
         >
