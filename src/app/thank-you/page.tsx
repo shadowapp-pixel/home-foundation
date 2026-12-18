@@ -8,11 +8,11 @@ const GIVE_URL =
 export const metadata = {
   title: "Thank You | Monarch Housing Partners",
   description:
-    "Thank you to everyone who came to Bernard's Friendraising Holiday Party. Together we raised over $4,200 for affordable housing in Maryland.",
+    "Thank you to everyone who came to Bernard's Friendraising Holiday Party. Together we raised over $4,300 for affordable housing in Maryland.",
   openGraph: {
     title: "Thank you, friends. | Monarch Housing Partners",
     description:
-      "Together we raised over $4,200 for Monarch Housing Partners at Bernard's Friendraising Holiday Party.",
+      "Together we raised over $4,300 for Monarch Housing Partners at Bernard's Friendraising Holiday Party.",
     type: "website",
     images: [
       {
@@ -65,7 +65,7 @@ export default function ThankYouPage() {
               className="text-white text-7xl lg:text-8xl font-bold leading-none tracking-tight tabular-nums"
               style={{ fontFamily: "var(--font-inter)" }}
             >
-              $4,200
+              $4,300
             </p>
             <p className="text-white/80 text-base lg:text-lg">
               for Monarch Housing Partners
@@ -124,12 +124,12 @@ export default function ThankYouPage() {
               questions, and you gave. Our goal for the evening was originally
               $2,000, but I quickly learned that goal didn’t align with the
               support system I had. So we raised the goal to $3,500 and all of
-              you raised over $4,200, blowing past it by 20 percent.
+              you raised over $4,300, blowing past it by over 20 percent.
               This number includes Giving Tuesday donations as well as the
               Friendraising donations.
             </p>
             <p>
-              For an organization in its very first year, raising over $4,200
+              For an organization in its very first year, raising over $4,300
               is no small thing. It’s a vote of confidence that I don’t take
               lightly, and I’m deeply grateful to every one of you. Thank you to
               those who gave, shared our story, or simply came to learn more:
