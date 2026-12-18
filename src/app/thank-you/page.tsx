@@ -155,7 +155,7 @@ export default function ThankYouPage() {
       </section>
 
       {/* Photos */}
-      <section className="py-12 bg-[#FAFAF7]">
+      <section className="pt-4 pb-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-8">
             <h2
