@@ -14,6 +14,14 @@ const PHOTOS: { src: string; alt: string }[] = [
   { src: "/thank-you/party-5.jpg", alt: "A Monarch Housing Partners sticker held up at the party" },
   { src: "/thank-you/party-6.jpg", alt: "The DJ smiling behind the turntables" },
   { src: "/thank-you/party-7.jpg", alt: "Three guests in holiday sweaters smiling together" },
+  { src: "/thank-you/DSC_6785.jpg", alt: "Guests painting wooden ornaments at the craft table" },
+  { src: "/thank-you/DSC_6803.jpg", alt: "Marshmallows roasting over the fire pit" },
+  { src: "/thank-you/DSC_6807.jpg", alt: "A guest and a little girl in pink headphones smiling at the craft table" },
+  { src: "/thank-you/DSC_6811.jpg", alt: "A guest hand-painting a wooden ornament" },
+  { src: "/thank-you/DSC_6830.jpg", alt: "Two finished hand-painted ornaments held up" },
+  { src: "/thank-you/DSC_6844.jpg", alt: "A guest dancing with a little girl in a Santa dress" },
+  { src: "/thank-you/DSC_6853.jpg", alt: "A smiling guest holding a microphone" },
+  { src: "/thank-you/DSC_6859.jpg", alt: "The crowd gathered in the gallery space" },
 ];
 
 const PLACEHOLDER_COUNT = 5;
