@@ -104,10 +104,10 @@ export default function ThankYouPage() {
       {/* Letter */}
       <section className="py-12 bg-white border-y border-[#EAE6DD]">
         <div className="max-w-5xl mx-auto px-6 lg:px-8">
-          <p className="text-[#C8A96B] text-base lg:text-lg font-semibold tracking-widest uppercase mb-4">
+          <p className="text-[#C8A96B] text-base lg:text-lg font-semibold tracking-widest uppercase mb-4 text-center">
             Letter from the Executive Director
           </p>
-          <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-6" />
+          <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-6 mx-auto" />
 
           <div className="space-y-4 text-[#2F2F2F]/85 text-lg lg:text-xl leading-relaxed">
             <p>Hi friends,</p>
