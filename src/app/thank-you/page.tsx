@@ -42,7 +42,7 @@ export default function ThankYouPage() {
           }}
         />
         <div className="relative z-10 max-w-4xl mx-auto px-6 lg:px-8 text-center flex flex-col items-center">
-          <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
+          <p className="text-[#C8A96B] text-base lg:text-lg font-semibold tracking-widest uppercase mb-3">
             Bernard’s Friendraising Holiday Party
           </p>
           <h1
@@ -78,9 +78,6 @@ export default function ThankYouPage() {
       <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
-              About Monarch Housing Partners
-            </p>
             <h2
               className="text-4xl lg:text-5xl text-[#1D3557] leading-tight mb-3"
               style={{ fontFamily: "var(--font-playfair)" }}
@@ -107,7 +104,7 @@ export default function ThankYouPage() {
       {/* Letter */}
       <section className="py-12 bg-white border-y border-[#EAE6DD]">
         <div className="max-w-5xl mx-auto px-6 lg:px-8">
-          <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-4">
+          <p className="text-[#C8A96B] text-base lg:text-lg font-semibold tracking-widest uppercase mb-4">
             Letter from the Executive Director
           </p>
           <div className="h-0.5 w-20 bg-gradient-to-r from-[#C8A96B] to-transparent mb-6" />
@@ -161,9 +158,6 @@ export default function ThankYouPage() {
       <section className="py-12 bg-[#FAFAF7]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8">
           <div className="text-center mb-8">
-            <p className="text-[#C8A96B] text-xs font-semibold tracking-widest uppercase mb-3">
-              Friendraising Holiday Party
-            </p>
             <h2
               className="text-4xl lg:text-5xl text-[#1D3557] leading-tight"
               style={{ fontFamily: "var(--font-playfair)" }}
