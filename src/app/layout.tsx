@@ -4,7 +4,7 @@ import { Playfair_Display, Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { GOOGLE_ADS_ID } from "@/lib/gtag";
+import { GA_MEASUREMENT_ID, GOOGLE_ADS_ID } from "@/lib/gtag";
 
 const playfair = Playfair_Display({
   subsets: ["latin"],
@@ -40,7 +40,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
 
-        {/* Google tag (gtag.js) for Google Ads */}
+        {/* Google tag (gtag.js) for Google Ads and Google Analytics */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`}
           strategy="afterInteractive"
@@ -52,6 +52,7 @@ export default function RootLayout({
             window.gtag = gtag;
             gtag('js', new Date());
             gtag('config', '${GOOGLE_ADS_ID}');
+            gtag('config', '${GA_MEASUREMENT_ID}');
           `}
         </Script>
       </body>

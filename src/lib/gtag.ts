@@ -1,6 +1,9 @@
 // Google Ads (Ad Grants) tag for Monarch Housing Partners.
 export const GOOGLE_ADS_ID = "AW-18634484236";
 
+// Google Analytics 4 measurement ID for monarchhp.org.
+export const GA_MEASUREMENT_ID = "G-QLC8277D66";
+
 // Conversion action: "Submit lead form"
 const LEAD_FORM_CONVERSION = `${GOOGLE_ADS_ID}/GZYPCMTXg80dEIzUzrVF`;
 
