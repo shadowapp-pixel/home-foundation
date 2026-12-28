@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { Heart, CheckCircle2 } from "lucide-react";
 import { trackLeadFormConversion } from "@/lib/gtag";
 
@@ -149,6 +150,14 @@ export default function ContactForm() {
         <Heart size={16} />
         {status === "loading" ? "Sending…" : "Send Message"}
       </button>
+
+      <p className="text-xs text-[#2F2F2F]/70 text-center">
+        See our{" "}
+        <Link href="/privacy" className="text-[#1D3557] underline underline-offset-2 hover:text-[#C8A96B]">
+          Privacy Policy
+        </Link>{" "}
+        for how we use your information.
+      </p>
     </form>
   );
 }
