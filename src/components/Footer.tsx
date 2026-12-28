@@ -31,6 +31,7 @@ export default function Footer() {
                 { href: "/programs", label: "Our Programs" },
                 { href: "/leadership", label: "Leadership" },
                 { href: "/contact", label: "Contact" },
+                { href: "/privacy", label: "Privacy Policy" },
               ].map((link) => (
                 <li key={link.href}>
                   <Link
